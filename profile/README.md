@@ -74,6 +74,22 @@ with Comparer("source.xlsx") as comparer:
     comparer.compare("result.xlsx")
 ```
 
+### MCP Server for AI Agents (Claude, Cursor, Copilot)
+Let AI agents compare PDF, Word, Excel, PowerPoint and text documents and produce diff reports through the GroupDocs engine — **locally over MCP**; no uploads, no cloud, works in evaluation mode out of the box and with your existing license.
+* **[GroupDocs.Comparison.Mcp](https://github.com/groupdocs-comparison/GroupDocs.Comparison.Mcp)**: The MCP server (MIT) — one-click IDE install buttons, Docker image, NuGet tool.
+* **[GroupDocs.Mcp.Installer](https://github.com/groupdocs/GroupDocs.Mcp.Installer)**: Cross-platform installer — wizard, per-client registration (Claude Desktop, Claude Code, VS Code, VS 2022, Cursor, Windsurf, Cline, Codex), and post-install verification.
+* **[GroupDocs.Comparison.Mcp.Tests](https://github.com/groupdocs-comparison/GroupDocs.Comparison.Mcp.Tests)**: Integration suite that verifies every published release on Linux/macOS/Windows.
+
+```bash
+# Install and run in one command (.NET 10), then just ask your agent:
+dnx GroupDocs.Comparison.Mcp --yes
+```
+
+> "Compare contract-v1.docx with contract-v2.docx and list every change."
+> "Mark up the differences between the two versions of the price list."
+
+🌐 [Product page](https://products.groupdocs.com/comparison/mcp/) · 📘 [MCP documentation](https://docs.groupdocs.com/comparison/mcp/) · 📦 [NuGet](https://www.nuget.org/packages/GroupDocs.Comparison.Mcp) · 🐳 [Docker](https://github.com/orgs/groupdocs-comparison/packages/container/package/comparison-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-comparison/groupdocs-comparison-mcp) · [All GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/)
+
 ---
 
 ## ✅ API Key Features & Benefits
